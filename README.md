@@ -1,3 +1,17 @@
+# SnakeGame
+
+A classic Snake game built with JavaScript.
+
+## Run locally
+
+Open `index.html` in a browser to play.
+
+## Author
+
+Built by [Amna Khan](https://github.com/AmnaKhan1323) — [Portfolio](https://amnakhan1323.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/amna-khan-38843b204)
+
+---
+
 # 🐍 Snake Game
 
 A classic Snake game built with vanilla JavaScript — guide the snake to eat food, grow longer, and avoid colliding with itself.
